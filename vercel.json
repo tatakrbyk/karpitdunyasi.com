@@ -1,3 +1,11 @@
 {
-  "installCommand": "npm install && npx prisma generate "
+  "build": {
+    "installCommand": "npm install && npx prisma generate"
+  },
+  "rewrites": [
+    {
+      "source": "/sitemap-products.xml",
+      "destination": "/api/sitemap-products"
+    }
+  ]
 }

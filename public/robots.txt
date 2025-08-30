@@ -4,6 +4,7 @@ Disallow: /api/
 Disallow: /_next/
 Disallow: /admin/
 Allow: /_next/static
+Allow: /api/sitemap-products
 Allow: /
 
 Sitemap: https://karpitdunyasi.com/sitemap.xml
