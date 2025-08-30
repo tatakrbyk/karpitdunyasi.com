@@ -1,0 +1,649 @@
+/* Genel Ayarlamalar */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap'); /* Sena Makina sitesine benzer bir font */
+
+/* Mobile First Approach */
+
+:root {
+    --primary-color: #dc3545; /* Kırmızı (Boostrap danger rengi gibi, canlı bir kırmızı) */
+    --secondary-color: #212529; /* Koyu gri/siyah tonu */
+    --text-color: #343a40; /* Daha açık siyah/koyu gri */
+    --light-bg: #f8f9fa; /* Hafif gri arka plan (beyaza yakın) */
+    --white-color: #ffffff; /* Beyaz */
+    --black-color: #000000; /* Tam siyah */
+    --border-color: #e9ecef; /* Çok açık gri sınır */
+    --link-hover-color: #c82333; /* Kırmızının koyu tonu */
+    --menu-bg-color: #ffffff; /* Menü arka planı beyaz */
+    --topbar-bg-color: #212529; /* Üst çubuk arkaplanı koyu gri/siyah */
+    --topbar-text-color: #ffffff; /* Üst çubuk metin rengi beyaz */
+    --whatsapp-color: #25D366; /* WhatsApp yeşili (bu renk değişmesin, marka rengi) */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--white-color);
+    position: relative; /* Fixed buton için gerekli */
+    padding-bottom: 70px; /* Footer ve fixed butonun çakışmaması için */
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--link-hover-color);
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Header Bölümü */
+.main-header {
+    background-color: var(--menu-bg-color);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Üst Çubuk */
+.top-bar {
+    background-color: var(--topbar-bg-color);
+    color: var(--topbar-text-color);
+    padding: 10px 0;
+    font-size: 0.9em;
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-bar-content {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    flex-wrap: wrap; /* Küçük ekranlarda sarmalama */
+}
+
+.contact-info span {
+    margin-right: 20px;
+}
+
+.contact-info i {
+    margin-right: 5px;
+    color: var(--primary-color); /* Telefon ve e-posta ikonları kırmızı */
+}
+
+.social-links a {
+    color: var(--topbar-text-color);
+    margin-left: 15px;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+}
+
+/* Ana Navigasyon */
+.main-nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.logo {
+    margin-right: 20px;
+}
+.logo img {
+    height: 120px; /* Logo yüksekliği */
+    max-width: 100%;
+}
+
+.main-nav ul {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav ul li {
+    position: relative;
+    margin-left: 30px;
+}
+
+.main-nav ul li a {
+    display: block;
+    padding: 10px 0;
+    color: var(--secondary-color);
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.main-nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+.main-nav ul li .dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--menu-bg-color);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    min-width: 200px;
+    z-index: 100;
+    border-top: 3px solid var(--primary-color);
+}
+
+.main-nav ul li:hover .dropdown,
+.main-nav ul li.active .dropdown { /* JS ile active sınıfı eklendiğinde de açılması için */
+    display: block;
+}
+
+.main-nav ul li .dropdown li {
+    margin: 0;
+}
+
+.main-nav ul li .dropdown li a {
+    padding: 12px 20px;
+    white-space: nowrap;
+    text-transform: none;
+    color: var(--secondary-color);
+}
+
+.main-nav ul li .dropdown li a:hover {
+    background-color: var(--light-bg);
+    color: var(--primary-color);
+}
+
+.main-nav ul li i.fa-chevron-down {
+    font-size: 0.7em;
+    margin-left: 5px;
+    vertical-align: middle;
+    transition: transform 0.3s ease;
+}
+
+.main-nav ul li.active i.fa-chevron-down {
+    transform: rotate(180deg);
+}
+
+.search-and-lang {
+    display: flex;
+    align-items: center;
+}
+
+.search-box {
+    position: relative;
+    margin-right: 20px;
+}
+
+.search-box input {
+    border: 1px solid var(--border-color);
+    padding: 8px 12px;
+    border-radius: 5px;
+    outline: none;
+    width: 180px;
+    transition: border-color 0.3s ease;
+}
+
+.search-box input:focus {
+    border-color: var(--primary-color);
+}
+
+.search-box button {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--secondary-color);
+    font-size: 1.1em;
+}
+
+/* Mevcut language-selector select stilini kaldır veya gizle */
+.language-selector select {
+    display: none; /* Select kutusunu tamamen gizle */
+}
+
+/* Yeni Dil Butonları Stili */
+.language-buttons {
+    display: flex;
+    border: 1px solid var(--border-color); /* Mevcut select kutusunun border'ı gibi */
+    border-radius: 5px;
+    overflow: hidden; /* Köşelerin yuvarlak olması için */
+    margin-left: 20px; /* Arama kutusu ile aynı boşluk */
+}
+
+.language-buttons .lang-button {
+    padding: 8px 12px;
+    background-color: var(--white-color); /* Beyaz arka plan */
+    color: var(--text-color); /* Koyu gri metin */
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    border: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+    line-height: 1; /* Metin dikeyde ortalanır */
+    display: flex; /* İçerik dikeyde ortalamak için */
+    align-items: center;
+    justify-content: center;
+}
+
+.language-buttons .lang-button:first-child {
+    border-right: 1px solid var(--border-color); /* Butonlar arası çizgi */
+}
+
+.language-buttons .lang-button:hover {
+    background-color: var(--light-bg); /* Hafif gri hover */
+    color: var(--primary-color); /* Kırmızı metin */
+}
+
+.language-buttons .lang-button.active {
+    background-color: var(--primary-color); /* Aktif olan kırmızı */
+    color: var(--white-color); /* Aktif olanın metni beyaz */
+    cursor: default;
+}
+
+
+.mobile-menu-toggle {
+    display: none; /* Masaüstünde gizle */
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    cursor: pointer;
+    color: var(--secondary-color);
+    margin-left: 20px;
+}
+
+/* Footer Bölümü */
+.main-footer {
+    background-color: var(--secondary-color); /* Koyu gri/siyah arka plan */
+    color: var(--white-color);
+    padding: 40px 0 20px;
+    font-size: 0.9em;
+}
+
+.footer-widgets {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.footer-widget {
+    flex: 1;
+    min-width: 250px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-widget:last-child {
+    margin-right: 0;
+}
+
+.footer-widget h4 {
+    color: var(--primary-color);
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.footer-widget h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+    background-color: var(--primary-color);
+}
+
+.footer-widget p {
+    margin-bottom: 10px;
+}
+
+.footer-widget ul {
+    padding: 0;
+}
+
+.footer-widget ul li {
+    margin-bottom: 8px;
+}
+
+.footer-widget ul li a {
+    color: #ccc; /* Daha açık gri linkler */
+    transition: color 0.3s ease;
+}
+
+.footer-widget ul li a:hover {
+    color: var(--primary-color);
+}
+
+.footer-widget.contact-info p i {
+    margin-right: 8px;
+    color: var(--primary-color);
+}
+
+.footer-widget .social-links {
+    margin-top: 20px;
+    display: flex; /* İkonları yan yana dizmek için */
+    gap: 10px; /* İkonlar arası boşluk */
+}
+
+.footer-widget .social-links a {
+    color: var(--white-color);
+    font-size: 1.3em;
+    transition: color 0.3s ease;
+}
+
+.footer-widget .social-links a:hover {
+    color: var(--primary-color);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    text-align: center;
+    color: #ccc;
+    font-size: 0.85em;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    margin: 5px 0;
+}
+
+/* Sabit WhatsApp Butonu */
+.whatsapp-fixed-button {
+    position: fixed;
+    bottom: 20px; /* Alt boşluk */
+    right: 20px; /* Sağ boşluk */
+    background-color: var(--whatsapp-color);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000; /* Diğer elementlerin üzerinde olması için */
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.whatsapp-fixed-button:hover {
+    transform: scale(1.1); /* Hover'da hafif büyüme efekti */
+    background-color: #20b05b; /* Daha koyu WhatsApp yeşili */
+}
+
+
+/* Responsive Düzenlemeler */
+@media (max-width: 992px) {
+    .main-nav ul {
+        display: none; /* Mobil menü devreye girince gizle */
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--menu-bg-color);
+        position: absolute;
+        top: 100%; /* Header'ın hemen altına */
+        left: 0;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        z-index: 99;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .main-nav.active ul {
+        display: flex; /* Aktif olduğunda göster */
+    }
+
+    .main-nav ul li {
+        margin: 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .main-nav ul li:last-child {
+        border-bottom: none;
+    }
+
+    .main-nav ul li a {
+        padding: 15px 20px;
+    }
+
+    .main-nav ul li .dropdown {
+        position: static; /* Mobil görünümde static yap */
+        box-shadow: none;
+        border-top: none;
+        width: 100%;
+    }
+
+    .mobile-menu-toggle {
+        display: block; /* Mobil cihazlarda göster */
+    }
+
+    .search-and-lang {
+        margin-left: auto; /* Arama ve dil seçicinin sağa yaslanması için */
+    }
+
+    .language-buttons {
+        margin-left: 10px; /* Mobil görünümde biraz boşluk azalt */
+    }
+}
+
+@media (max-width: 768px) {
+    .top-bar-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .contact-info span {
+        margin-right: 0;
+        margin-bottom: 5px;
+    }
+
+    .social-links {
+        margin-top: 10px;
+    }
+
+    .main-nav-container {
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        flex-basis: 100%;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .search-and-lang {
+        width: 100%;
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    .search-box input {
+        width: 100%; /* Arama kutusunu genişlet */
+    }
+
+    .footer-widgets {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-widget {
+        margin-right: 0;
+        width: 90%;
+        text-align: center;
+    }
+
+    .footer-widget h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .footer-widget .social-links {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .whatsapp-fixed-button {
+        width: 50px; /* Küçük ekranlarda boyutu küçült */
+        height: 50px;
+        font-size: 1.8em;
+        bottom: 15px;
+        right: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo img {
+        height: 50px;
+    }
+    
+    .container {
+        padding: 0 10px;
+    }
+    
+    .top-bar {
+        padding: 8px 0;
+        font-size: 0.8em;
+    }
+    
+    .contact-info span {
+        margin-right: 10px;
+        display: block;
+        margin-bottom: 5px;
+    }
+    
+    .social-links a {
+        margin-left: 10px;
+        font-size: 1em;
+    }
+    
+    .main-nav {
+        padding: 10px 0;
+    }
+    
+    .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .nav-menu li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav-menu a {
+        padding: 12px 15px;
+        display: block;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .search-box input {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+    
+    .search-box button {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+    
+    .whatsapp-fixed-button {
+        width: 45px;
+        height: 45px;
+        font-size: 1.6em;
+        bottom: 10px;
+        right: 10px;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 360px) {
+    .container {
+        padding: 0 8px;
+    }
+    
+    .logo img {
+        height: 45px;
+    }
+    
+    .top-bar {
+        font-size: 0.75em;
+    }
+    
+    .nav-menu a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+    
+    .whatsapp-fixed-button {
+        width: 40px;
+        height: 40px;
+        font-size: 1.4em;
+    }
+}
+/* Genel Boşluk Ayarları */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Sayfanın tam yüksekliğini almasını sağlar */
+    min-height: 100vh; /* En az ekran yüksekliği kadar olmasını sağlar */
+    display: flex; /* Flexbox kullanarak içerik düzenini sağlar */
+    flex-direction: column; /* İçeriklerin dikey olarak sıralanmasını sağlar */
+}
+
+body {
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+}
+
+main {
+    flex-grow: 1; /* main içeriğinin kalan tüm boşluğu kaplamasını sağlar */
+}
+
+/* iframe için ek düzeltme */
+/* contact.css dosyasında bu kural zaten var gibi görünüyor,
+   ancak emin olmak için kontrol edebilirsiniz. */
+.contact-map iframe {
+    display: block; /* iframe altındaki varsayılan boşluğu kaldırır */
+    margin-bottom: 0; /* Eğer iframe'in altında varsayılan bir margin varsa kaldırır */
+}
+
+/* Footer için ek düzeltme */
+.main-footer {
+    margin-top: 0; /* Footer'ın üstündeki gereksiz boşluğu kaldırmak için */
+}
+

@@ -1,0 +1,103 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model admin_users {
+  id            Int      @id @default(autoincrement())
+  username      String   @unique
+  email         String?  @unique
+  password_hash String
+  created_at    DateTime @default(now())
+  updated_at    DateTime @updatedAt
+}
+
+model categories {
+  id            Int       @id @default(autoincrement())
+  name          String    @unique
+  slug          String    @unique
+  description   String?
+  created_at    DateTime  @default(now())
+  updated_at    DateTime  @updatedAt
+  is_indexable  Boolean?  @default(true)
+  is_in_sitemap Boolean?  @default(true)
+  canonical_url String?
+  meta_title    String?
+  meta_description String?
+  products      products[]
+}
+
+model products {
+  id                   Int       @id @default(autoincrement())
+  name                 String
+  slug                 String    @unique
+  description          String?
+  short_description    String?
+  price                Decimal   @default(0)
+  old_price            Decimal?
+  discount_percentage  Int?
+  stock                Int       @default(0)
+  sku                  String?
+  brand                String?
+  primary_category_id  Int?
+  is_new               Boolean   @default(false)
+  is_featured          Boolean   @default(false)
+  is_slider            Boolean   @default(false)
+  is_offer             Boolean   @default(false)
+  gallery_urls         Json?
+  canonical_url        String?
+  meta_title           String?
+  meta_description     String?
+  ikas_store_url       String?
+  gtin                 String? // Global Trade Item Number (UPC, EAN, ISBN, JAN)
+  mpn                  String? // Manufacturer Part Number
+  condition            String? @default("new") // e.g., "new", "used", "refurbished"
+  google_product_category String? // Google's product category
+  is_indexable         Boolean?  @default(true)
+  is_in_sitemap        Boolean?  @default(true)
+  created_at           DateTime  @default(now())
+  updated_at           DateTime  @updatedAt
+
+  category categories? @relation(fields: [primary_category_id], references: [id])
+  images   product_images[]
+}
+
+model product_images {
+  id         Int      @id @default(autoincrement())
+  product_id Int
+  url        String
+  alt        String?
+
+  product products @relation(fields: [product_id], references: [id])
+}
+
+model homepage_banners {
+  id            Int      @id @default(autoincrement())
+  title         String
+  image_url     String
+  link_url      String?
+  display_order Int      @default(0)
+  is_active     Boolean  @default(true)
+  created_at    DateTime @default(now())
+  updated_at    DateTime @updatedAt
+}
+
+model brands {
+  id         Int      @id @default(autoincrement())
+  name       String   @unique
+  slug       String   @unique
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt
+}
+
+model page_settings {
+  id         Int      @id @default(autoincrement())
+  page_type  String   @unique
+  settings   Json
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt
+}

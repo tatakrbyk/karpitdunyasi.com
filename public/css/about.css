@@ -1,0 +1,135 @@
+/* about.css içeriği */
+
+/* about.html'e özel veya genel olabilecek ek stiller buraya gelebilir */
+.about-content {
+    padding: 80px 0;
+}
+
+.about-section {
+    margin-bottom: 60px;
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.about-section h2 {
+    font-size: 2.2em;
+    color: var(--secondary-color);
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.about-section p {
+    font-size: 1.1em;
+    color: var(--text-color);
+    line-height: 1.8;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Mission-Vision-Values bölümleri */
+.mission-vision-values {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.mvv-item {
+    flex: 1;
+    min-width: 280px;
+    background-color: var(--light-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+.mvv-item h3 {
+    font-size: 1.8em;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.mvv-item p {
+    font-size: 1em;
+    color: var(--text-color);
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* Responsive Düzenlemeler */
+@media (max-width: 768px) {
+    .about-content {
+        padding: 50px 0;
+    }
+    .about-section {
+        padding: 25px;
+    }
+    .about-section h2 {
+        font-size: 1.8em;
+    }
+    .about-section p {
+        font-size: 1em;
+    }
+    .mission-vision-values {
+        flex-direction: column;
+    }
+}
+
+.page-hero {
+    background-color: #f7f7f7; /* Açık gri arka plan */
+    padding: 2px 0; /* İç boşluğu azaltıldı, yüksekliği ayarlar */
+    text-align: center; /* İçerik ortalama */
+}
+
+.page-hero h1 {
+    font-size: 2.8em; /* "KURUMSAL" başlık boyutu */
+    color: var(--secondary-color); /* Başlık rengi */
+    margin-bottom: 8px; /* Breadcrumb ile arasına boşluk hafif azaltıldı */
+}
+
+/* Breadcrumb için stiller */
+.breadcrumb {
+    font-size: 1.1em; /* "Ana Sayfa / Kurumsal" yazı boyutu */
+    color: var(--text-color); /* Metin rengi */
+}
+
+.breadcrumb a {
+    color: var(--primary-color); /* Link rengi */
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb span.separator {
+    margin: 0 5px; /* Ayırıcı etrafındaki boşluk */
+    color: var(--text-color); /* Ayırıcı rengi */
+}
+
+.kategori-listesi {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 sütun */
+  gap: 10px 20px;                        /* satır ve sütun aralığı */
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.kategori-listesi li {
+  margin-bottom: 8px;
+}
+
+.kategori-listesi a {
+  display: block;
+  white-space: nowrap;        /* Taşma olursa aşağı kaymasın */
+  overflow: hidden;           /* Taşanı gizle */
+  text-overflow: ellipsis;    /* ... koy */
+}

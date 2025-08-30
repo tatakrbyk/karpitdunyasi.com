@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://karpitdunyasi.com/static-sitemap.xml</loc>
+    <lastmod>2025-09-01T00:00:00+03:00</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://karpitdunyasi.com/api/sitemap-products</loc>
+    <lastmod>${new Date().toISOString()}</lastmod>
+  </sitemap>
+</sitemapindex>

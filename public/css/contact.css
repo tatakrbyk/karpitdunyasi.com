@@ -1,0 +1,256 @@
+/* İletişim Sayfası Stilleri */
+
+/* Sayfa Başlığı ve Breadcrumb */
+.page-hero {
+    background-color: var(--light-bg);
+    padding: 60px 0;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.page-hero h1 {
+    font-size: 2.8em;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.page-hero .breadcrumb {
+    margin: 0;
+    padding: 0;
+}
+
+.page-hero .breadcrumb ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0; /* Eklenen margin'i sıfırla */
+}
+
+.page-hero .breadcrumb li {
+    font-size: 1.1em;
+    color: var(--text-color);
+    margin: 0 5px; /* Breadcrumb öğeleri arası boşluk */
+}
+
+.page-hero .breadcrumb li a {
+    color: var(--primary-color);
+}
+
+.page-hero .breadcrumb li:not(:last-child)::after {
+    content: '/';
+    margin-left: 10px;
+    color: var(--text-color);
+}
+
+/* İletişim Bilgileri Blokları */
+.contact-content {
+    padding: 80px 0;
+}
+
+.section-padding {
+    padding: 80px 0; /* Genel bölümler için boşluk */
+}
+
+.contact-info-blocks {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.info-block {
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    flex: 1;
+    min-width: 280px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-block:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.info-block i {
+    font-size: 3em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.info-block h3 {
+    font-size: 1.6em;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.info-block p {
+    font-size: 1.1em;
+    color: var(--text-color);
+    margin-bottom: 0;
+}
+
+.info-block p a {
+    color: var(--text-color); /* Link rengini normal metin rengi yap */
+    transition: color 0.3s ease;
+}
+
+.info-block p a:hover {
+    color: var(--primary-color); /* Hover'da kırmızı yap */
+}
+
+/* İletişim Formu ve Harita */
+.contact-form-and-map {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.contact-form,
+.contact-map {
+    flex: 1;
+    min-width: 450px; /* Minimum genişlik ayarlaması */
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form h2 {
+    font-size: 2em;
+    color: var(--secondary-color);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+    color: var(--text-color);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+}
+
+.form-group textarea {
+    resize: vertical; /* Dikeyde boyutlandırmaya izin ver */
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: var(--link-hover-color);
+    transform: translateY(-2px);
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 450px; /* Sabit yükseklik */
+    border-radius: 8px;
+    display: block; /* iframe altındaki boşluğu kaldırmak için */
+}
+
+/* Responsive Düzenlemeler (İletişim Sayfası İçin) */
+@media (max-width: 1200px) {
+    .contact-form,
+    .contact-map {
+        min-width: unset; /* Minimum genişliği kaldır */
+        flex-basis: 100%; /* Daha küçük ekranlarda tam genişlik al */
+    }
+}
+
+@media (max-width: 768px) {
+    .page-hero {
+        padding: 40px 0;
+    }
+
+    .page-hero h1 {
+        font-size: 2.2em;
+    }
+
+    .page-hero .breadcrumb li {
+        font-size: 0.9em;
+    }
+
+    .contact-content {
+        padding: 50px 0;
+    }
+
+    .contact-info-blocks {
+        flex-direction: column; /* Mobil cihazlarda alt alta sırala */
+        align-items: center;
+    }
+
+    .info-block {
+        width: 90%; /* Daha dar ekranlarda genişliği ayarla */
+    }
+
+    .contact-form-and-map {
+        flex-direction: column;
+    }
+
+    .contact-form,
+    .contact-map {
+        width: 100%; /* Tam genişlik */
+        padding: 25px;
+    }
+
+    .contact-map iframe {
+        height: 300px; /* Mobil için harita yüksekliğini ayarla */
+    }
+}
+
+@media (max-width: 480px) {
+    .info-block {
+        padding: 20px;
+    }
+
+    .info-block i {
+        font-size: 2.5em;
+    }
+
+    .info-block h3 {
+        font-size: 1.4em;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 10px 12px;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 1em;
+    }
+}
