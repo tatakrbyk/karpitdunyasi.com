@@ -685,3 +685,6 @@ main {
     margin-top: 0; /* Footer'ın üstündeki gereksiz boşluğu kaldırmak için */
 }
 
+.text-center {
+    text-align: center;
+}
