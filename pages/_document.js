@@ -45,6 +45,12 @@ class MyDocument extends Document {
           <meta name="theme-color" content="#ffffff" />
           {/* Default SEO tags */}
           <meta name="author" content="Karpit Dünyası" />
+          <meta property="og:image" content="/images/KD_Logo.png" />
+          <meta property="og:image:alt" content="Karpit Dünyası Logo" />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+          <meta name="twitter:card" content="summary_large_image" />
+          <meta name="twitter:image" content="/images/KD_Logo.png" />
           <meta name="google-site-verification" content="5Iuld6y-rH6TrtBSvlqu416FmP7pT_PoMYqlogfuA24" />
           
                     
@@ -70,6 +76,16 @@ class MyDocument extends Document {
           
           {/* Preload critical fonts or CSS if any */}
           {/* <link rel="preload" href="/fonts/roboto.woff2" as="font" type="font/woff2" crossOrigin="anonymous" /> */}
+          <script type="application/ld+json">
+          {`
+            {
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "url": "https://karpitdunyasi.com",
+              "logo": "https://karpitdunyasi.com/images/KD_Logo.png"
+            }
+          `}
+          </script>
         </Head>
         <body>
           
