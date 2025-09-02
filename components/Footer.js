@@ -26,6 +26,12 @@ export default function Footer() {
                 <li><Link href="/contact">İletişim</Link></li>
               </ul>
             </div>
+            <div className="footer-widget contracts">
+              <h4>Sözleşmeler</h4>
+              <ul>
+                <li><Link href="/gizlilik-politasi/iptal-ve-iade-kosullari">İptal ve İade Koşulları</Link></li>
+              </ul>
+            </div>
             <div className="footer-widget contact-info">
               <h4>İletişim Bilgileri</h4>
               <p><i className="fas fa-phone"></i> +90 542 824 28 45</p>
