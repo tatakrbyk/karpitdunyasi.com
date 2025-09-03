@@ -254,6 +254,22 @@ const ProductDetailPage = ({ product }) => {
               </div> */}
 
               <div className="product-actions">
+                <a 
+                  href={`https://wa.me/905434866714?text=Ürün hakkında bilgi almak istiyorum: ${product.name}`} 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className="btn-whatsapp"
+                  onClick={() => {
+                    if (typeof gtag !== "undefined") {
+                      gtag('event', 'conversion', {
+                        'send_to': 'AW-17524091889/WzTJCNHcgJIbEPHXkaRB'
+                      });
+                    }
+                  }}
+                >
+                  WhatsApp ile İletişim
+                </a>
+
                 <a href={`https://wa.me/905434866714?text=Ürün hakkında bilgi almak istiyorum: ${product.name}`} target="_blank" rel="noopener noreferrer" className="btn-whatsapp">
                   <i className="fab fa-whatsapp"></i> WhatsApp ile Sor
                 </a>
