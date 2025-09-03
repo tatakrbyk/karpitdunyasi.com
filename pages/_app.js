@@ -22,7 +22,7 @@ function MyApp({ Component, pageProps }) {
 
         // Google Ads için (sayfa görüntüleme dönüşümü)
         window.gtag('event', 'page_view', {
-          send_to: 'AW-17524091889/WzTJCNHcgJIbEPHXkaRB',
+          send_to: 'AW-17524091889/12ouCKbThZIbEPHXkaRB',
           page_path: url,
         });
       }
