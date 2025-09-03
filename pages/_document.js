@@ -40,7 +40,40 @@ class MyDocument extends Document {
               `,
             }}
           />
-          
+          <script
+            dangerouslySetInnerHTML={{
+              __html: `
+                function gtag_report_conversion(url) {
+                  var callback = function () {
+                    if (typeof(url) != 'undefined') {
+                      window.location = url;
+                    }
+                  };
+                  gtag('event', 'conversion', {
+                      'send_to': 'AW-17524091889/WzTJCNHcgJIbEPHXkaRB',
+                      'value': 1.0,
+                      'currency': 'TRY',
+                      'transaction_id': '',
+                      'event_callback': callback
+                  });
+                  return false;
+                }
+              `,
+            }}
+          />
+
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "Organization",
+                name: "Karpit Dünyası",
+                url: "https://www.karpitdunyasi.com",
+                logo: "https://www.karpitdunyasi.com/images/KD_Logo.png"
+              }),
+            }}
+          />
           {/* Theme color for mobile address bar */}
           <meta name="theme-color" content="#ffffff" />
           <link rel="icon" href="/images/KD_Logo.png" />
