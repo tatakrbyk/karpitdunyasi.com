@@ -76,7 +76,8 @@ class MyDocument extends Document {
           />
           {/* Theme color for mobile address bar */}
           <meta name="theme-color" content="#ffffff" />
-          <link rel="icon" href="/images/KD_Logo.png" />
+          <link rel="icon" href="https://www.karpitdunyasi.com/images/KD_Logo.png" type="image/png" />
+
           {/* Default SEO tags */}
           <meta name="author" content="Karpit Dünyası" />
           <meta property="og:image" content="/images/KD_Logo.png" />
