@@ -104,9 +104,6 @@
           <meta property="twitter:description" content="Karpit Dünyası olarak sanayi ekipmanları, hırdavat malzemeleri ve endüstriyel çözümler sunuyoruz. Kaliteli ürünler, uygun fiyatlar ve hızlı teslimat." />
           <meta property="twitter:image" content="https://www.karpitdunyasi.com/images/KD_Logo.png" />
 
-          {/* Canonical URL */}
-          <link rel="canonical" href="https://www.karpitdunyasi.com/" />
-
           <link rel="stylesheet" href="/css/style.css" />
           <link rel="stylesheet" href="/css/home.css" />
           <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
