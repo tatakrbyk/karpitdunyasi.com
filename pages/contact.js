@@ -30,7 +30,7 @@ export default function ContactPage() {
                             <div className="info-block">
                                 <i className="fas fa-map-marker-alt"></i>
                                 <h3>Adres</h3>
-                                <p>Organize Sanayi Bölgesi Keresteciler Sitesi 1. Blok No:1 Konya/TÜRKİYE</p>
+                                <p>Konya/TÜRKİYE</p>
                             </div>
                             <div className="info-block">
                                 <i className="fas fa-phone-alt"></i>
