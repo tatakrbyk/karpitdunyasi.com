@@ -39,7 +39,7 @@ const IptalVeIadeKosullari = () => {
 
           <p>12.SATICININ CAYMA HAKKI BİLDİRİMİ YAPILACAK İLETİŞİM BİLGİLERİ:</p>
           <p>EPOSTA: karpitdunyasi@gmail.com</p>
-          <p>TEL:0543 486 67 14</p>
+          <p>TEL:0542 824 28 72</p>
 
           <h2>CAYMA HAKKININ SÜRESİ:</h2>
           <p>13.Alıcı, satın aldığı eğer bir hizmet ise, bu 14 günlük süre sözleşmenin imzalandığı tarihten itibaren başlar. Cayma hakkı süresi sona ermeden önce, tüketicinin onayı ile hizmetin ifasına başlanan hizmet sözleşmelerinde cayma hakkı kullanılamaz.</p>

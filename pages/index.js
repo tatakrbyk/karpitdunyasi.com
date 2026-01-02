@@ -182,7 +182,7 @@
             <Link href="/products" className="btn-primary">
               Ürünlerimizi İnceleyin
             </Link>
-            <a href="https://wa.me/905434866714" target="_blank" rel="noopener noreferrer" className="btn-primary contact-btn">
+            <a href="https://wa.me/905428242872" target="_blank" rel="noopener noreferrer" className="btn-primary contact-btn">
               <i className="fab fa-whatsapp" style={{ marginRight: '5px' }}></i>İletişime Geç
             </a>
           </div>
@@ -359,7 +359,7 @@
                         <span className="current-price">₺{product.price}</span>
                         </div>
                         <div className="product-buttons">
-                        <a href="https://wa.me/905434866714" target="_blank" rel="noopener noreferrer" className="contact-btn">
+                        <a href="https://wa.me/905428242872" target="_blank" rel="noopener noreferrer" className="contact-btn">
                         <i className="fab fa-whatsapp"></i> İletişime Geç
                         </a>
                         </div>

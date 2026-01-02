@@ -34,8 +34,7 @@ export default function Footer() {
             </div>
             <div className="footer-widget contact-info">
               <h4>İletişim Bilgileri</h4>
-              <p><i className="fas fa-phone"></i> +90 542 824 28 45</p>
-              <p><i className="fas fa-phone"></i> +90 543 486 67 14</p>
+              <p><i className="fas fa-phone"></i> +90 542 824 28 72</p>
               <p><i className="fas fa-envelope"></i> karpitdunyasi@gmail.com</p>
               <div className="social-links">
                 <a href="https://www.facebook.com/karpitdunyasi" target="_blank" rel="noopener noreferrer">
@@ -47,10 +46,10 @@ export default function Footer() {
                 <a href="https://tr.linkedin.com/company/karpitdunyasi" target="_blank" rel="noopener noreferrer">
                   <i className="fab fa-linkedin-in"></i>
                 </a>
-                <a href="https://wa.me/905434866714" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/905428242872" target="_blank" rel="noopener noreferrer">
                   <i className="fab fa-whatsapp"></i>
                 </a>
-                <a href="https://wa.me/905434866714" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/905428242872" target="_blank" rel="noopener noreferrer">
                   <i className="fab fa-whatsapp"></i>
                 </a>
               </div>
@@ -62,7 +61,7 @@ export default function Footer() {
         </div>
       </footer>
       <a 
-        href="https://wa.me/905434866714" 
+        href="https://wa.me/905428242872" 
         className="whatsapp-fixed-button" 
         target="_blank" 
         rel="noopener noreferrer"

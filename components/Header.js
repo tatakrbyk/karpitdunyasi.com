@@ -14,8 +14,7 @@ export default function Header() {
         <div className="container">
           <div className="top-bar-content">
             <div className="contact-info">
-              <span><i className="fas fa-phone"></i> +90 542 824 28 45</span>
-              <span><i className="fas fa-phone"></i> +90 543 486 67 14</span>
+              <span><i className="fas fa-phone"></i> +90 542 824 28 72</span>
               <span><i className="fas fa-envelope"></i> karpitdunyasi@gmail.com</span>
             </div>
             <div className="social-links">
@@ -28,7 +27,7 @@ export default function Header() {
               <a href="https://tr.linkedin.com/company/karpitdunyasi" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-linkedin-in"></i>
               </a>
-              <a href="https://wa.me/905434866714" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/905428242872" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-whatsapp"></i>
               </a>
             </div>

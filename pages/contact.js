@@ -30,12 +30,12 @@ export default function ContactPage() {
                             <div className="info-block">
                                 <i className="fas fa-map-marker-alt"></i>
                                 <h3>Adres</h3>
-                                <p>Konya/TÜRKİYE</p>
+                                <p>Akşamsettin Mahallesi Ağaköy Sokak Denge Sitesi 1/19 Selçuklu/Konya </p>
                             </div>
                             <div className="info-block">
                                 <i className="fas fa-phone-alt"></i>
                                 <h3>Telefon</h3>
-                                <p><a href="tel:+905428242845">+90 542 824 28 45</a></p>
+                                <p><a href="tel:+905428242872">+90 542 824 28 72</a></p>
                             </div>
                             <div className="info-block">
                                 <i className="fas fa-envelope"></i>
